@@ -30,4 +30,4 @@ You can parse your yaml file with online [ YAML PARSER](https://yaml-online-pars
   - head:"MrDarkiMC"<br>
   - name:"Custom Display Name"<br>
   - lore:"This is first line \nThis is 2nd line \nThis is 3rd line"<br>
-  - potion:"strength:2:3000,speed:2:3000" #potion:"[type]:[amplifier]:[duration]"
+  - potion:"strength:2:3000,speed:2:3000" #potion:"[type]:[amplifier]:[duration]" # this applies to POTION and TIPPED_ARROW
