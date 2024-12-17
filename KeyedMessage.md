@@ -15,7 +15,7 @@ public static Configs config;
    }
 ```
  <br>to setup your config so it will work<br>
-Player can be null<br>
+Player can be null(only for broadcast, ops, and getText method)<br>
 Usage example:<br>
 new KeyedMessage(player,"messages.reach-maximum-homes,Map.of("{homesCount}",homes.getHomes())")<br>
 
