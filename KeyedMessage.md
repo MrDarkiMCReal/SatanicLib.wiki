@@ -17,15 +17,19 @@ public static Configs config;
  <br>to setup your config so it will work<br>
 Player can be null(only for broadcast, ops, and getText method)<br>
 Usage example:<br>
-new KeyedMessage(player,"messages.reach-maximum-homes,Map.of("{homesCount}",homes.getHomes())")<br>
+```
+new KeyedMessage(player,"messages.bought-success",Map.of("\\{amount}",String.valueOf(sellAmount),"\\{price}",String.valueOf(totalmoney))).send();
+```
+Make sure you put \\\ to your brackets. otherwise method will throw Illigal repetition exeption<br>
 
 Configuration example
 ```
 messages:
-  reach-maximum-homes:
+  bought-success:
     enable: true
     text:
-      - 'This is fancy text parsed with PAPI & hex support'
-      - '&7 Dear %player_name%, your homes count: {homesCount}'
+      - ''
+      - 'Sell successful in amount of {amount} for {price} per item'
+      - ''
 ```
 Text also can be an String, just use 1 line of list
