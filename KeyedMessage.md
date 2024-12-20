@@ -18,9 +18,8 @@ public static Configs config;
 Player can be null(only for broadcast, ops, and getText method)<br>
 Usage example:<br>
 ```
-new KeyedMessage(player,"messages.bought-success",Map.of("\\{amount}",String.valueOf(sellAmount),"\\{price}",String.valueOf(totalmoney))).send();
+new KeyedMessage(player,"messages.bought-success",Map.of("{amount}",String.valueOf(sellAmount),"{price}",String.valueOf(totalmoney))).send();
 ```
-Make sure you put \\\ to your brackets. otherwise method will throw Illigal repetition exeption<br>
 
 Configuration example
 ```
